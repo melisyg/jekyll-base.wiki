@@ -1,6 +1,6 @@
 Melissa Girona - Netlify Take-Home
 
-1) Rank your five favorites, and five least favorites, activities from this list: https://gist.github.com/fool/b0f254ff8c72a5765b6a9138249789d6
+1. Rank your five favorites, and five least favorites, activities from this list: https://gist.github.com/fool/b0f254ff8c72a5765b6a9138249789d6
 Favorite
 1 Debug a customer's build using a programming language and framework that you've never seen before
 2 Write and maintain documentation for our software and blog posts for our website.
@@ -63,5 +63,5 @@ Netlify Support - Melissa
  /netlify/anything/*  https://www.google.com/search?q=:anything
 
 
-10) (optional/bonus) Could you give us a suggestion to improve this test or the job posting? I enjoyed the test, but I could definitely get carried away with the development side. After signing up with GitHub, I installed the GitHub desktop app. I almost created a server to setup the DNS. I had to reel myself back in and focus on Netlify and the take-home exercise.
+10) (optional/bonus) Could you give us a suggestion to improve this test or the job posting? I enjoyed the test, but I could get carried away with the development side. After signing up with GitHub, I installed the GitHub desktop app. I almost created a server to setup the DNS. I had to reel myself back in and focus on Netlify and the take-home exercise.
 
